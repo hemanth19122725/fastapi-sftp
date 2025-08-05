@@ -1,0 +1,38 @@
+angular
+
+
+
+ng new appname ------to create an angular app
+
+for higher versions we need to use ng new my-app --no-standalone
+
+
+
+ng serve ----------to run the angular application
+
+
+
+ng g component component-name ----------------To create new component
+
+
+
+ng generate interface models/interfacename --- To create a new interface
+
+
+
+
+
+
+
+
+
+
+
+
+
+22-07-2025
+
+
+to generate a module ===== ng generate module moduleName
+
+to generate a component and link to module ==== ng generate component home --module == moduleName
